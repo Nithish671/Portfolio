@@ -1,0 +1,21 @@
+.project-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.project-card:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+a:focus, button:focus {
+  outline: 3px solid rgba(66,165,245,0.25);
+  outline-offset: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 420px) {
+  .display-5 {
+    font-size: 1.6rem;
+  }
+}
